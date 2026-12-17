@@ -86,3 +86,10 @@
 - Create a file in `src/templates/modules/` that exports a module. Use `filetype.js` as a model.
 - Add it to `MODULES` in `src/templates/index.js`.
 - Run `npm test`. Registration fails if the module breaks the schema, reuses an id or targets restricted content.
+
+
+### `Disclaimer`
+
+- It is intended for the reconnaissance stage of authorised security assessments, for auditing what your own organisation has exposed to search engines.
+- Use on assets you own or have written permission to assess.
+- This author is not responsible for the misuse of the tool.
