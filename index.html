@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta
+      name="description"
+      content="Build structured search queries from a keyword, domain or name."
+    />
+    <title>Scopeline</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#results">Skip to queries</a>
+    <header class="masthead">
+      <h1 class="product-name">Scopeline</h1>
+      <form class="search" id="search-form" role="search">
+        <label class="search-label" for="subject">Keyword, domain or name</label>
+        <input
+          class="search-input"
+          id="subject"
+          type="text"
+          inputmode="search"
+          enterkeyhint="done"
+          autocomplete="off"
+          autocapitalize="off"
+          autocorrect="off"
+          spellcheck="false"
+          placeholder="e.g. example.com"
+          aria-describedby="input-message"
+        />
+        <p class="search-message" id="input-message" role="status"></p>
+      </form>
+      <p class="notice">
+        For research on your own assets, or on others with permission. Do not use it to find
+        credentials or private personal data. Queries are built in this browser and go to Google or
+        the Wayback Machine only when you open one.
+      </p>
+    </header>
+    <div class="workspace">
+      <details class="filters" id="filters">
+        <summary class="filters-summary">Filters</summary>
+        <div id="filter-options"></div>
+        <button class="action" id="clear-filters" type="button">Clear filters</button>
+      </details>
+      <main class="results-column">
+        <p class="summary" id="summary" role="status"></p>
+        <div id="results" tabindex="-1"></div>
+      </main>
+      <aside class="methodology" aria-labelledby="methodology-title">
+        <h2 class="methodology-title" id="methodology-title">Method</h2>
+        <ol class="steps" id="methodology-steps"></ol>
+      </aside>
+    </div>
+    <p class="copy-status" id="copy-status" role="status"></p>
+    <noscript>Scopeline needs JavaScript to build queries.</noscript>
+  </body>
+</html>

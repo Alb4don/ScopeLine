@@ -1,0 +1,45 @@
+:root {
+  color-scheme: light dark;
+
+  --color-page: #f5f7f9;
+  --color-field: #ffffff;
+  --color-ink: #17202b;
+  --color-muted: #51606f;
+  --color-line: #d3dae1;
+  --color-control: #74828f;
+  --color-accent: #1f4f8f;
+  --color-accent-wash: #dfe9f6;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  --text-small: 0.8125rem;
+  --text-body: 0.9375rem;
+  --text-query: 1rem;
+  --text-heading: 1.25rem;
+  --text-input: clamp(1.5rem, 1.1rem + 2vw, 2.25rem);
+
+  --font-text: system-ui, 'Segoe UI', 'Noto Sans', 'Liberation Sans', sans-serif;
+  --font-code:
+    ui-monospace, 'Cascadia Mono', 'SF Mono', Consolas, 'DejaVu Sans Mono', 'Liberation Mono',
+    monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-page: #1a212a;
+    --color-field: #232c37;
+    --color-ink: #e8edf2;
+    --color-muted: #a6b3c0;
+    --color-line: #37434f;
+    --color-control: #8593a1;
+    --color-accent: #9cc3f2;
+    --color-accent-wash: #2a3d54;
+  }
+}
